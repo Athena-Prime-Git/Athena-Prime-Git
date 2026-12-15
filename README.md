@@ -14,151 +14,127 @@
 
 </div>
 
----
 
-## 01 / Identity, with signal
+## 01 / Identity brief
 
-I'm **Athena Raven XD**, an independent builder interested in the space where technology, creativity, and problem-solving meet.
-
-My current explorations include AI-assisted development, Android applications, web technologies, gaming utilities, and open-source projects. I enjoy understanding how things work, testing ideas, and turning useful concepts into real projects.
-
-I value **honesty, curiosity, thoughtful engineering, accessibility, and continuous learning**. I prefer clear evidence over impressive-sounding claims: if a feature is experimental, simulated, or not yet verified, it should be described that way.
-
-| SIGNAL | PROFILE |
-|:--|:--|
-| **Identity** | Independent Builder · AI Explorer |
-| **Focus** | AI · Android · Web · Open Source |
-| **Approach** | Explore → Build → Test → Refine |
-| **Principles** | Honesty · Curiosity · Accessibility |
-
-<details>
-<summary><b>A small piece of the operating philosophy</b></summary>
-
-```js
-const athena = {
-  name: "Athena Raven XD",
-  roles: ["Independent Builder", "AI Explorer"],
-  interests: [
-    "AI-assisted development",
-    "Android applications",
-    "Web technologies",
-    "Gaming utilities",
-    "Open source"
-  ],
-  workflow: ["Explore", "Build", "Test", "Refine"],
-  principles: ["Honesty", "Curiosity", "Accessibility"],
-  motto: "Beyond the ordinary. Beyond the visible."
-};
+```text
+ATHENA RAVEN XD
+────────────────────────────────────────────────────────────
+IDENTITY       Independent Builder · AI Explorer
+FOCUS          Android · Web · AI-assisted development
+INTERESTS      Gaming utilities · Creative technology
+APPROACH       Explore → Build → Test → Refine
+PRINCIPLES     Honesty · Curiosity · Accessibility
+STATUS         Learning, building, and sharing in public
+────────────────────────────────────────────────────────────
 ```
-</details>
+
+I'm **Athena Raven XD**. I enjoy exploring how technology works, learning new tools, and turning ideas into practical digital projects. My interests sit at the intersection of software, mobile experiences, gaming utilities, and AI-assisted development.
+
+I value clear communication and honest engineering. I aim to distinguish working features from prototypes, experiments, and simulated data rather than making claims that a project cannot yet support.
 
 ---
 
-## 02 / What moves the work
+## 02 / What drives the work
 
-<table>
+<table width="100%">
 <tr>
 <td width="33%" valign="top">
 
-**01 — EXPLORE**
+### EXPLORE
 
-Follow questions, investigate unfamiliar technology, and understand the problem before choosing a solution.
-
-</td>
-<td width="33%" valign="top">
-
-**02 — BUILD**
-
-Turn promising ideas into interfaces, experiments, prototypes, and useful digital tools.
+Research unfamiliar tools, ask questions, and understand the problem before choosing an approach.
 
 </td>
 <td width="33%" valign="top">
 
-**03 — REFINE**
+### BUILD
 
-Test what was built, be transparent about limitations, and improve the details that matter.
+Turn ideas into interfaces, experiments, prototypes, and useful digital tools.
+
+</td>
+<td width="33%" valign="top">
+
+### REFINE
+
+Test the result, learn from limitations, and improve what matters.
 
 </td>
 </tr>
 </table>
 
-*The goal is not to look finished. The goal is to make meaningful progress.*
-
 ---
 
-## 03 / The tools behind the signal
+## 03 / Technical interests
 
 <div align="center">
 
-[![Technology stack](https://skillicons.dev/icons?i=javascript,typescript,python,react,vite,tailwind,html,css,kotlin,androidstudio,git,github,linux&perline=7)](https://skillicons.dev)
+[![Technology interests](https://skillicons.dev/icons?i=javascript,typescript,python,react,vite,html,css,kotlin,androidstudio,git,github,linux&perline=6)](https://skillicons.dev)
 
 </div>
 
-<sub>These icons represent technologies I use, study, or explore. They are not a claim of equal proficiency in every tool.</sub>
+<sub>These icons represent technologies in my learning and project work. They do not imply professional-level proficiency in every technology shown.</sub>
 
 ---
 
-## 04 / Built, shipped, shared
+## 04 / Selected project
+
+<table width="100%">
+<tr>
+<td width="65%" valign="top">
 
 ### 🪶 [RavenXD Optimizer](https://github.com/AthenaRavenXD/RavenXD-Optimizer)
 
-A mobile-first gaming utility focused on touch interaction, reflex practice, profiles, and an accessible PWA experience.
+A mobile-focused gaming utility project exploring touch interaction, practice tools, local profiles, and a more accessible gaming companion experience.
 
-**Project highlights**
-- Interactive touch and pointer testing.
-- Tap-speed, swipe, and reflex practice tools.
-- Local profiles and per-game configuration.
-- Progressive Web App capabilities.
-- Android packaging through a Capacitor-based workflow.
+**Project areas**
+- Touch and pointer interaction testing.
+- Tap-speed, swipe, and reflex practice.
+- Local profiles and game-specific settings.
+- Progressive Web App experience.
+- Android packaging and launch integration.
 
-<sub>**Engineering transparency:** Some performance dashboard values are simulated. They should not be interpreted as live hardware telemetry or proof of device-wide CPU/GPU optimization. The project is being developed with a focus on accurate feature claims and responsible device access.</sub>
+**Development note:** Some dashboard metrics are currently simulated. They are not presented as live hardware telemetry or proof of device-wide optimization. The project prioritizes transparent feature descriptions and responsible device access.
 
-<div align="center">
+</td>
+<td width="35%" valign="middle" align="center">
 
-[![RavenXD repository](https://github-readme-stats.vercel.app/api/pin/?username=AthenaRavenXD&repo=RavenXD-Optimizer&theme=transparent&hide_border=true&title_color=9aabff&icon_color=91a5ff)](https://github.com/AthenaRavenXD/RavenXD-Optimizer)
+[![RavenXD repository card](https://github-readme-stats.vercel.app/api/pin/?username=AthenaRavenXD&repo=RavenXD-Optimizer&theme=transparent&hide_border=true&title_color=9aabff&icon_color=91a5ff)](https://github.com/AthenaRavenXD/RavenXD-Optimizer)
 
-[**Explore the repository →**](https://github.com/AthenaRavenXD/RavenXD-Optimizer)
-
-</div>
+</td>
+</tr>
+</table>
 
 ---
 
-## 05 / Momentum, made visible
+## 05 / GitHub activity
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=AthenaRavenXD&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&title_color=9aabff&icon_color=91a5ff&text_color=c7d0ed" alt="GitHub profile statistics" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AthenaRavenXD&layout=compact&hide_border=true&theme=transparent&title_color=9aabff&text_color=c7d0ed" alt="Most used programming languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=AthenaRavenXD&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&title_color=9aabff&icon_color=91a5ff&text_color=c7d0ed" alt="GitHub account statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AthenaRavenXD&layout=compact&hide_border=true&theme=transparent&title_color=9aabff&text_color=c7d0ed" alt="Languages detected in public repositories" />
 
 <br/>
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=AthenaRavenXD&theme=transparent&hide_border=true&ring=849cff&fire=9aabff&currStreakLabel=9aabff&sideLabels=c7d0ed&dates=8792b5)](https://github.com/AthenaRavenXD)
+[![Contribution streak](https://streak-stats.demolab.com?user=AthenaRavenXD&theme=transparent&hide_border=true&ring=849cff&fire=9aabff&currStreakLabel=9aabff&sideLabels=c7d0ed&dates=8792b5)](https://github.com/AthenaRavenXD)
 
 </div>
 
+<sub>Statistics and language breakdowns are generated by external services and may be delayed or unavailable. Language percentages describe detected repository code, not a measure of skill.</sub>
+
 ---
 
-## 06 / The trail behind the work
+## 06 / Contribution trail
 
 <div align="center">
 
-[![Athena's activity graph](https://github-readme-activity-graph.vercel.app/graph?username=AthenaRavenXD&bg_color=0b1020&color=c7d0ed&line=8197ed&point=dce5ff&area=true&hide_border=true)](https://github.com/AthenaRavenXD)
+[![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=AthenaRavenXD&bg_color=0b1020&color=c7d0ed&line=8197ed&point=dce5ff&area=true&hide_border=true)](https://github.com/AthenaRavenXD)
 
 </div>
 
-*Every experiment leaves a trace. Every contribution becomes part of the journey.*
-
 ---
 
-## 07 / Make something worth noticing
-
-I enjoy thoughtful collaboration with people who care about craft, context, and building things that are genuinely useful.
-
-If you're exploring an idea, working on an interesting project, or simply want to exchange knowledge, feel free to reach out.
-
----
-
-## 08 / Find me across the network
+## 07 / Connect
 
 <div align="center">
 
@@ -172,8 +148,8 @@ If you're exploring an idea, working on an interesting project, or simply want t
 
 <br/>
 
-<img src="https://img.shields.io/badge/X-◉-202020?style=for-the-badge&logo=x&logoColor=white" alt="X icon, link not configured" />
-<img src="https://img.shields.io/badge/WhatsApp-◉-202020?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp icon, link not configured" />
+<img src="https://img.shields.io/badge/X-Account%20link%20coming%20soon-202020?style=for-the-badge&logo=x&logoColor=white" alt="X account, link not configured" />
+<img src="https://img.shields.io/badge/WhatsApp-Link%20not%20configured-202020?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp, link not configured" />
 
 </div>
 
@@ -181,8 +157,8 @@ If you're exploring an idea, working on an interesting project, or simply want t
 
 <div align="center">
 
-### 🖤 *Beyond the ordinary. Beyond the visible.*
+### *Beyond the ordinary. Beyond the visible.*
 
-<sub>Designed with purpose by **Athena Raven XD** · Explore. Build. Refine.</sub>
+<sub>Athena Raven XD · Explore. Build. Refine.</sub>
 
 </div>

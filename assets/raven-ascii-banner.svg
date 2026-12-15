@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+<title id="title">Athena Raven XD — animated ASCII raven</title>
+<desc id="desc">A raven emblem reconstructed from terminal characters, fading in and out in a dark cyber dashboard.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070914"/><stop offset="1" stop-color="#11172a"/></linearGradient>
+ <linearGradient id="ink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f18de7"/><stop offset=".42" stop-color="#b18bff"/><stop offset=".72" stop-color="#69e4e5"/><stop offset="1" stop-color="#a4aaff"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="850" rx="24" fill="url(#bg)"/>
+<g opacity=".16" stroke="#8195d7" stroke-width="1"><path d="M0 70H1200M0 780H1200"/><path d="M40 0V850M1160 0V850"/></g>
+<text x="70" y="48" fill="#92a5e8" font-family="monospace" font-size="15" letter-spacing="4">ATHENA RAVEN XD // PROFILE SIGNAL</text>
+<text x="1125" y="48" fill="#6575a9" font-family="monospace" font-size="12" text-anchor="end">ARXD-001</text>
+<g filter="url(#glow)" fill="url(#ink)" font-family="monospace" font-size="11.5" xml:space="preserve">
+<text x="70" y="82" class="art">                                              .</text>
+<text x="70" y="94" class="art">                                             .:</text>
+<text x="70" y="106" class="art">                                            .X</text>
+<text x="70" y="118" class="art">                                           :5.</text>
+<text x="70" y="130" class="art">                                          sM:</text>
+<text x="70" y="142" class="art">                                        :3M:</text>
+<text x="70" y="154" class="art">                                      ,2H3.</text>
+<text x="70" y="166" class="art">                                    :2HHX</text>
+<text x="70" y="178" class="art">                                  ;3GG3;</text>
+<text x="70" y="190" class="art">                          :  .r.ihGGhs</text>
+<text x="70" y="202" class="art">                         ;: ;3shSGM2,</text>
+<text x="70" y="214" class="art">                        :A sHHGGH3;    .,,......</text>
+<text x="70" y="226" class="art">                       .h:XGGSGMX ,rA5hhhhhh5Ar:</text>
+<text x="70" y="238" class="art">                       33AGSSH3ir5MMh3333hh2;</text>
+<text x="70" y="250" class="art">                      2MMGSSM2XhHMhhhhh3353hh3X:</text>
+<text x="70" y="262" class="art">                     2MHGSHhMHGGGGGGGGGGHHh352535Xi,         .,</text>
+<text x="70" y="274" class="art">                   .2MHSSHHSSGh5Xsi;;;;rsX5hh322XXAAXsi;.   ,X</text>
+<text x="70" y="286" class="art">                  :3MHSSGGhA;.              .;rssi:.       ;5,</text>
+<text x="70" y="298" class="art">                 r3hHSSMA,    .iA3h5Xi:,,.        ..     .X5i</text>
+<text x="70" y="310" class="art">               :2hhHShr     r3GShs,                    ,rsAr</text>
+<text x="70" y="322" class="art">             .rXsri5s    .XH##3;                    :iri,ii</text>
+<text x="70" y="334" class="art">                  ,.    sH#9Hi            .,:;;;ii;i:. ,r:..</text>
+<text x="70" y="346" class="art">                      :h##S2         :sAAXri:,.      ,i;.:,</text>
+<text x="70" y="358" class="art">                     sGSSGr       .X5Ai.           ,,, :i.</text>
+<text x="70" y="370" class="art">                    2SSGH:       Ahs              ..:ii:</text>
+<text x="70" y="382" class="art">                   5GHHM,      :hX              .,::,</text>
+<text x="70" y="394" class="art">                  2HMMh,      ;M:   .rXXri:.</text>
+<text x="70" y="406" class="art">                 XMhhh:      :3.  .XXi.               ,</text>
+<text x="70" y="418" class="art">                ;hhhMr     :A5.  ,s;sMHr ,,          ,..</text>
+<text x="70" y="430" class="art">                5h3h2    ,2A:    . sSBM .;             rX</text>
+<text x="70" y="442" class="art">               r353M:   s5:          ,  :              25</text>
+<text x="70" y="454" class="art">               255h2   AX       .,.                    hs</text>
+<text x="70" y="466" class="art">              :225Mi  sA   .isXr;:.          ;s;      :H,</text>
+<text x="70" y="478" class="art">              rAA5h. ,5 ,XMSS5Xi,           ,i r:     35</text>
+<text x="70" y="490" class="art">              rAA35  2A2HGHHHAi:,.          .s:X.    sG:</text>
+<text x="70" y="502" class="art">              rAA5A  5s:    ,isr             ;3. r: :#A</text>
+<text x="70" y="514" class="art">              iAA5A            ,r,           .A  ,5rHh</text>
+<text x="70" y="526" class="art">              ,XX22            , i  ,  .     ,A   :Hh.</text>
+<text x="70" y="538" class="art">               sAX2,           s  : ,  :     :A   sh,</text>
+<text x="70" y="550" class="art">               .AXAr           2  :   ,:    .2:  ih:</text>
+<text x="70" y="562" class="art">                :sAX;         Xs  ,   s     A;  ;3:</text>
+<text x="70" y="574" class="art">                 .sXi:       r5      ii   .A;   r,</text>
+<text x="70" y="586" class="art">                   ;r;:.    r3.     iX   ,2;     .;</text>
+<text x="70" y="598" class="art">                     ..    i3.     XA   ;5:     :5;</text>
+<text x="70" y="610" class="art">                          ;3.    ;3s   s5,     r5:</text>
+<text x="70" y="622" class="art">                         ,5.    X3:   22      X2.</text>
+<text x="70" y="634" class="art">                         2,  , .H,  ,hA     :5X</text>
+<text x="70" y="646" class="art">                        :X  ;; .M. ,Mr     r3i</text>
+<text x="70" y="658" class="art">                        X:  X; ,H. s3    .23,</text>
+<text x="70" y="670" class="art">                        A   sA ,H. s5   iM2</text>
+<text x="70" y="682" class="art">                        X i .M,.H. s5  2Hs</text>
+<text x="70" y="694" class="art">                        s;s  i3:H. s5:HM:</text>
+<text x="70" y="706" class="art">                        :5s   ;;H. sSS5</text>
+<text x="70" y="718" class="art">                         2A    .3 .MSr</text>
+<text x="70" y="730" class="art">                          X      ;Gh,</text>
+<text x="70" y="742" class="art">                                sGA</text>
+<text x="70" y="754" class="art">                               AM;</text>
+<text x="70" y="766" class="art">                              X2</text>
+<text x="70" y="778" class="art">                             :r</text>
+<animate attributeName="opacity" values="0.16;0.16;1;1;0.16" keyTimes="0;0.18;0.38;0.72;1" dur="8s" repeatCount="indefinite"/>
+</g>
+<g font-family="monospace">
+ <text x="650" y="180" fill="#f0f2ff" font-size="42" font-weight="bold">ATHENA</text>
+ <text x="650" y="230" fill="#f0f2ff" font-size="42" font-weight="bold">RAVEN XD</text>
+ <text x="652" y="270" fill="#8fa4e9" font-size="14" letter-spacing="3">INDEPENDENT BUILDER / AI EXPLORER</text>
+ <path d="M650 300H1115" stroke="#566aa9" opacity=".65"/>
+ <text x="650" y="350" fill="#f0a4e8" font-size="16">[ FOCUS ]</text>
+ <text x="650" y="380" fill="#d5ddfa" font-size="18">AI-assisted development</text>
+ <text x="650" y="410" fill="#d5ddfa" font-size="18">Android · Web · Open Source</text>
+ <text x="650" y="440" fill="#d5ddfa" font-size="18">Gaming utilities · Creative tech</text>
+ <path d="M650 475H1115" stroke="#566aa9" opacity=".65"/>
+ <text x="650" y="520" fill="#8ce3e5" font-size="16">[ WORKFLOW ]</text>
+ <text x="650" y="550" fill="#d5ddfa" font-size="18">EXPLORE  →  BUILD  →  TEST  →  REFINE</text>
+ <path d="M650 585H1115" stroke="#566aa9" opacity=".65"/>
+ <text x="650" y="630" fill="#f0a4e8" font-size="16">[ PRINCIPLES ]</text>
+ <text x="650" y="660" fill="#d5ddfa" font-size="18">Honesty · Curiosity · Accessibility</text>
+ <text x="650" y="715" fill="#7e8fbe" font-size="13">BEYOND THE ORDINARY. BEYOND THE VISIBLE.</text>
+</g>
+<text x="70" y="815" fill="#6575a9" font-family="monospace" font-size="11" letter-spacing="2">ASCII RECONSTRUCTION FROM THE OFFICIAL RAVEN MARK</text>
+</svg>

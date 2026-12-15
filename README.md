@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/athena-raven-hero.svg" alt="Athena Raven XD - Beyond the ordinary. Beyond the visible." width="100%" />
+<img src="./assets/raven-ascii-banner.svg" alt="Animated ASCII Raven portrait and Athena Raven XD profile dashboard" width="100%" />
 
 ### Independent Builder · AI Explorer · Cyber Architect
 

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="340" viewBox="0 0 850 340" role="img" aria-labelledby="title desc">
+  <title id="title">Athena Raven XD — profile signal</title>
+  <desc id="desc">A dark terminal profile banner with an animated sonar pulse, geometric raven, and account telemetry.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#1e293b" stroke-width=".65" opacity=".58"/>
+    </pattern>
+    <radialGradient id="radarGlow">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity=".2"/>
+      <stop offset=".65" stop-color="#818cf8" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#060913" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    text { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
+    .pulse { transform-box: fill-box; transform-origin: center; animation: sonar 4s ease-out infinite; }
+    .pulse.delay { animation-delay: 2s; }
+    .sweep { transform-origin: 688px 174px; animation: rotate 12s linear infinite; }
+    .blink { animation: blink 1.5s steps(2, start) infinite; }
+    .meter { animation: meter 2.4s ease-in-out infinite alternate; }
+    .meter.m2 { animation-delay: .4s; }
+    .meter.m3 { animation-delay: .8s; }
+    @keyframes sonar { 0% { opacity: .8; transform: scale(.2); } 100% { opacity: 0; transform: scale(1.45); } }
+    @keyframes rotate { to { transform: rotate(360deg); } }
+    @keyframes blink { 50% { opacity: .28; } }
+    @keyframes meter { from { opacity: .35; } to { opacity: 1; } }
+  </style>
+
+  <rect x="1" y="1" width="848" height="338" rx="14" fill="#060913" stroke="#1e293b"/>
+  <rect x="1" y="1" width="848" height="338" rx="14" fill="url(#grid)" opacity=".72"/>
+  <circle cx="688" cy="172" r="155" fill="url(#radarGlow)"/>
+  <path d="M16 58H834" stroke="#1e293b"/>
+  <rect x="26" y="21" width="7" height="7" rx="1" fill="#38bdf8" class="blink"/>
+  <text x="43" y="28" fill="#818cf8" font-size="11" letter-spacing="1.25">// EDITORIAL PROFILE: ATHENA-RAVEN-XD</text>
+  <text x="824" y="28" fill="#64748b" font-size="9" text-anchor="end">SYS.01 / 2026</text>
+
+  <g opacity=".8" fill="none" stroke="#38bdf8">
+    <circle cx="688" cy="172" r="42" stroke-opacity=".46"/>
+    <circle cx="688" cy="172" r="76" stroke-opacity=".3" stroke-dasharray="2 7"/>
+    <circle cx="688" cy="172" r="112" stroke-opacity=".22" stroke-dasharray="1 9"/>
+    <circle cx="688" cy="172" r="42" class="pulse"/>
+    <circle cx="688" cy="172" r="42" class="pulse delay"/>
+    <path d="M688 48V296M564 172H812M600 84L776 260M600 260L776 84" stroke-opacity=".12"/>
+    <path d="M688 172L748 92" stroke="url(#accent)" stroke-width="1.5" stroke-opacity=".75" class="sweep"/>
+  </g>
+  <g fill="#38bdf8" filter="url(#glow)">
+    <circle cx="688" cy="60" r="2"/><circle cx="800" cy="172" r="2"/>
+    <circle cx="688" cy="284" r="2"/><circle cx="576" cy="172" r="2"/>
+  </g>
+  <g transform="translate(633 115)" fill="none" stroke="url(#accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+    <path d="M54 5 88 24 68 27 101 42 73 43 90 61 63 55 74 75 54 67 34 75 45 55 18 61 35 43 7 42 40 27 20 24Z"/>
+    <path d="m54 5-7 32 7 30 7-30Z" fill="#0b1020"/>
+    <path d="m47 37-30-9m43 9 29-8M47 48 31 58m29-10 14 10" opacity=".72"/>
+    <path d="m49 35-18-8 17 2m9 6 18-8-17 2" stroke="#c7d2fe" stroke-width="1.5"/>
+    <path d="M52 67 46 83 54 76 62 83 56 67" stroke="#818cf8" stroke-width="1.7"/>
+  </g>
+  <text x="688" y="218" fill="#64748b" font-size="8" text-anchor="middle" letter-spacing="2">RAVEN // SIGNAL ORIGIN</text>
+  <path d="M588 234H788" stroke="#1e293b" stroke-dasharray="2 5"/>
+  <text x="688" y="250" fill="#38bdf8" font-size="8" text-anchor="middle" letter-spacing="1.5">LAT 37.7749° N · LINK STABLE</text>
+
+  <text x="32" y="94" fill="#64748b" font-size="9" letter-spacing="2">IDENTITY / BUILDER PROFILE</text>
+  <text x="30" y="145" fill="#e2e8f0" font-size="39" font-weight="700" letter-spacing="-1.5">Athena Raven XD</text>
+  <rect x="31" y="160" width="3" height="20" fill="url(#accent)"/>
+  <text x="45" y="173" fill="#94a3b8" font-size="12">Independent Builder · AI Explorer · Android &amp; Web</text>
+  <text x="32" y="210" fill="#818cf8" font-size="11">[SIGNAL_UNIT] <tspan fill="#64748b">&gt;&gt;</tspan> <tspan fill="#cbd5e1">status:</tspan> <tspan fill="#38bdf8">ACTIVE</tspan> <tspan fill="#64748b">·</tspan> <tspan fill="#cbd5e1">GitHub_Linked ::</tspan> <tspan fill="#38bdf8">Online</tspan></text>
+  <text x="32" y="233" fill="#64748b" font-size="9">Curiosity into craft. Practical tools, thoughtful experiments.</text>
+  <g transform="translate(32 253)">
+    <rect width="8" height="8" rx="1" fill="#38bdf8"/>
+    <path d="M4 10V14" stroke="#38bdf8" opacity=".55"/>
+    <text x="16" y="8" fill="#64748b" font-size="8" letter-spacing="1">CURRENT DIRECTIVE</text>
+    <text x="16" y="23" fill="#cbd5e1" font-size="10">EXPLORE <tspan fill="#38bdf8">/</tspan> BUILD <tspan fill="#38bdf8">/</tspan> REFINE</text>
+  </g>
+
+  <path d="M22 288H828" stroke="#1e293b"/>
+  <g transform="translate(32 305)">
+    <text x="0" y="0" fill="#64748b" font-size="8" letter-spacing="1.3">REPOS</text>
+    <text x="0" y="22" fill="#e2e8f0" font-size="16" font-weight="700">06</text>
+    <rect x="42" y="-10" width="24" height="2" rx="1" fill="#818cf8" class="meter"/>
+  </g>
+  <path d="M213 296V329M414 296V329M615 296V329" stroke="#1e293b"/>
+  <g transform="translate(234 305)">
+    <text x="0" y="0" fill="#64748b" font-size="8" letter-spacing="1.3">STARS</text>
+    <text x="0" y="22" fill="#e2e8f0" font-size="16" font-weight="700">04</text>
+    <rect x="42" y="-10" width="24" height="2" rx="1" fill="#38bdf8" class="meter m2"/>
+  </g>
+  <g transform="translate(435 305)">
+    <text x="0" y="0" fill="#64748b" font-size="8" letter-spacing="1.3">COMMITS</text>
+    <text x="0" y="22" fill="#e2e8f0" font-size="16" font-weight="700">SYNC</text>
+    <rect x="54" y="-10" width="24" height="2" rx="1" fill="#818cf8" class="meter m3"/>
+  </g>
+  <g transform="translate(636 305)">
+    <text x="0" y="0" fill="#64748b" font-size="8" letter-spacing="1.3">FOCUS</text>
+    <text x="0" y="20" fill="#cbd5e1" font-size="10">ANDROID <tspan fill="#38bdf8">&amp;</tspan> WEB</text>
+    <circle cx="144" cy="-2" r="3" fill="#38bdf8" class="blink"/>
+  </g>
+</svg>

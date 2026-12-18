@@ -1,164 +1,50 @@
 <div align="center">
 
-<img src="./assets/raven-ascii-banner.svg" alt="Animated ASCII Raven portrait and Athena Raven XD profile dashboard" width="100%" />
+<img src="./assets/hero-banner.svg" alt="Athena Raven XD — independent builder, AI explorer, Android and web" width="100%" />
 
-### Independent Builder · AI Explorer · Cyber Architect
+<img src="./assets/cards-trio.svg" alt="Explore, build, and refine" width="100%" />
 
-*Curiosity starts the signal. Building gives it form.*
-
-[![Profile Views](https://komarev.com/ghpvc/?username=AthenaRavenXD&style=flat-square&color=667eea&label=PROFILE+VIEWS)](https://github.com/AthenaRavenXD)
-[![Followers](https://img.shields.io/github/followers/AthenaRavenXD?style=flat-square&color=6477c8&label=FOLLOWERS)](https://github.com/AthenaRavenXD?tab=followers)
-[![Stars](https://img.shields.io/github/stars/AthenaRavenXD?affiliations=OWNER%2CCOLLABORATOR&style=flat-square&color=8b78d6&label=STARS)](https://github.com/AthenaRavenXD?tab=repositories)
-
-**I explore ideas, build practical digital tools, and keep learning through every experiment.**
+<img src="./assets/tech-signal.svg" alt="TypeScript, React, Kotlin, Android, Vite, Tailwind, Git, and GitHub Actions" width="100%" />
 
 </div>
 
-
-## 01 / Identity brief
-
-```text
-ATHENA RAVEN XD
-────────────────────────────────────────────────────────────
-IDENTITY       Independent Builder · AI Explorer
-FOCUS          Android · Web · AI-assisted development
-INTERESTS      Gaming utilities · Creative technology
-APPROACH       Explore → Build → Test → Refine
-PRINCIPLES     Honesty · Curiosity · Accessibility
-STATUS         Learning, building, and sharing in public
-────────────────────────────────────────────────────────────
-```
-
-I'm **Athena Raven XD**. I enjoy exploring how technology works, learning new tools, and turning ideas into practical digital projects. My interests sit at the intersection of software, mobile experiences, gaming utilities, and AI-assisted development.
-
-I value clear communication and honest engineering. I aim to distinguish working features from prototypes, experiments, and simulated data rather than making claims that a project cannot yet support.
-
----
-
-## 02 / What drives the work
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top">
-
-### EXPLORE
-
-Research unfamiliar tools, ask questions, and understand the problem before choosing an approach.
-
-</td>
-<td width="33%" valign="top">
-
-### BUILD
-
-Turn ideas into interfaces, experiments, prototypes, and useful digital tools.
-
-</td>
-<td width="33%" valign="top">
-
-### REFINE
-
-Test the result, learn from limitations, and improve what matters.
-
-</td>
-</tr>
-</table>
-
----
-
-## 03 / Technical interests
-
 <div align="center">
 
-[![Technology interests](https://skillicons.dev/icons?i=javascript,typescript,python,react,vite,html,css,kotlin,androidstudio,git,github,linux&perline=6)](https://skillicons.dev)
+### // SELECTED PROJECT
+
+<a href="https://github.com/AthenaRavenXD/RavenXD-Optimizer"><strong>RavenXD Optimizer ↗</strong></a>
+
+**Android APK build · touch calibration engine**
+
+An Android and web gaming utility exploring responsive touch practice, calibration workflows, and a focused mobile experience.
+
+[![RavenXD Optimizer repository](https://github-readme-stats.vercel.app/api/pin/?username=AthenaRavenXD&repo=RavenXD-Optimizer&theme=transparent&hide_border=true)](https://github.com/AthenaRavenXD/RavenXD-Optimizer)
 
 </div>
 
-<sub>These icons represent technologies in my learning and project work. They do not imply professional-level proficiency in every technology shown.</sub>
-
----
-
-## 04 / Selected project
-
-<table width="100%">
-<tr>
-<td width="65%" valign="top">
-
-### 🪶 [RavenXD Optimizer](https://github.com/AthenaRavenXD/RavenXD-Optimizer)
-
-A mobile-focused gaming utility project exploring touch interaction, practice tools, local profiles, and a more accessible gaming companion experience.
-
-**Project areas**
-- Touch and pointer interaction testing.
-- Tap-speed, swipe, and reflex practice.
-- Local profiles and game-specific settings.
-- Progressive Web App experience.
-- Android packaging and launch integration.
-
-**Development note:** Some dashboard metrics are currently simulated. They are not presented as live hardware telemetry or proof of device-wide optimization. The project prioritizes transparent feature descriptions and responsible device access.
-
-</td>
-<td width="35%" valign="middle" align="center">
-
-[![RavenXD repository card](https://github-readme-stats.vercel.app/api/pin/?username=AthenaRavenXD&repo=RavenXD-Optimizer&theme=transparent&hide_border=true&title_color=9aabff&icon_color=91a5ff)](https://github.com/AthenaRavenXD/RavenXD-Optimizer)
-
-</td>
-</tr>
-</table>
-
----
-
-## 05 / GitHub activity
-
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=AthenaRavenXD&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&title_color=9aabff&icon_color=91a5ff&text_color=c7d0ed" alt="GitHub account statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AthenaRavenXD&layout=compact&hide_border=true&theme=transparent&title_color=9aabff&text_color=c7d0ed" alt="Languages detected in public repositories" />
+### // GITHUB SIGNAL
 
-<br/>
-
-[![Contribution streak](https://streak-stats.demolab.com?user=AthenaRavenXD&theme=transparent&hide_border=true&ring=849cff&fire=9aabff&currStreakLabel=9aabff&sideLabels=c7d0ed&dates=8792b5)](https://github.com/AthenaRavenXD)
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=AthenaRavenXD&show_icons=true&theme=transparent&hide_border=true" alt="GitHub stats for AthenaRavenXD" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AthenaRavenXD&layout=compact&theme=transparent&hide_border=true" alt="Most-used languages in AthenaRavenXD repositories" />
 
 </div>
 
-<sub>Statistics and language breakdowns are generated by external services and may be delayed or unavailable. Language percentages describe detected repository code, not a measure of skill.</sub>
-
----
-
-## 06 / Contribution trail
-
 <div align="center">
 
-[![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=AthenaRavenXD&bg_color=0b1020&color=c7d0ed&line=8197ed&point=dce5ff&area=true&hide_border=true)](https://github.com/AthenaRavenXD)
+### // OPEN CHANNELS
 
-</div>
-
----
-
-## 07 / Connect
-
-<div align="center">
-
+[![Instagram](https://img.shields.io/badge/Instagram-%40athena__raven__xd-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/athena_raven_xd)
+[![Threads](https://img.shields.io/badge/Threads-%40athena__raven__xd-111111?style=for-the-badge&logo=threads&logoColor=white)](https://www.threads.net/@athena_raven_xd)
 [![Facebook](https://img.shields.io/badge/Facebook-AthenaRavenXD-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/AthenaRavenXD)
-[![Instagram](https://img.shields.io/badge/Instagram-@athena__raven__xd-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/athena_raven_xd)
-[![Threads](https://img.shields.io/badge/Threads-@athena__raven__xd-111111?style=for-the-badge&logo=threads&logoColor=white)](https://www.threads.net/@athena_raven_xd)
 [![Telegram](https://img.shields.io/badge/Telegram-AthenaRavenXD-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/AthenaRavenXD)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Athena%20Prime-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/athena-prime)
-[![Email](https://img.shields.io/badge/Email-Contact%20Athena-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:athena.drakos.6447@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-athena--prime-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/athena-prime)
+[![Email](https://img.shields.io/badge/Email-athena.drakos.6447%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:athena.drakos.6447@gmail.com)
 
-<br/>
+<br />
 
-<img src="https://img.shields.io/badge/X-Account%20link%20coming%20soon-202020?style=for-the-badge&logo=x&logoColor=white" alt="X account, link not configured" />
-<img src="https://img.shields.io/badge/WhatsApp-Link%20not%20configured-202020?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp, link not configured" />
-
-</div>
-
----
-
-<div align="center">
-
-### *Beyond the ordinary. Beyond the visible.*
-
-<sub>Athena Raven XD · Explore. Build. Refine.</sub>
+<sub>Explore the unknown. Build with intent. Refine what matters.</sub>
 
 </div>

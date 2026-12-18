@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="220" viewBox="0 0 850 220" role="img" aria-labelledby="title desc">
+  <title id="title">Explore, build, refine</title>
+  <desc id="desc">Three cyber-editorial cards describing Athena's creative process.</desc>
+  <defs>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <pattern id="microgrid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M16 0H0V16" fill="none" stroke="#1e293b" stroke-width=".45" opacity=".4"/>
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
+    .glint { animation: glint 3s ease-in-out infinite alternate; }
+    .glint.g2 { animation-delay: .7s; }
+    .glint.g3 { animation-delay: 1.4s; }
+    .index { animation: index 2.8s ease-in-out infinite; }
+    .index.i2 { animation-delay: .5s; }
+    .index.i3 { animation-delay: 1s; }
+    @keyframes glint { from { opacity: .45; } to { opacity: 1; } }
+    @keyframes index { 50% { fill: #38bdf8; } }
+  </style>
+  <rect x="1" y="1" width="848" height="218" rx="14" fill="#060913" stroke="#1e293b"/>
+  <text x="26" y="29" fill="#64748b" font-size="9" letter-spacing="1.4">// WORKING METHOD / 03 OPERATIONS</text>
+  <path d="M26 41H824" stroke="#1e293b"/>
+
+  <g transform="translate(26 56)">
+    <rect width="254" height="140" rx="8" fill="#0b1020" stroke="#1e293b"/>
+    <rect width="254" height="2" rx="1" fill="url(#accent)" class="glint"/>
+    <rect x="1" y="3" width="252" height="136" rx="7" fill="url(#microgrid)" opacity=".32"/>
+    <text x="18" y="28" fill="#818cf8" font-size="10" letter-spacing="1" class="index">01 / EXPLORE</text>
+    <path d="M18 42H55" stroke="#818cf8" stroke-width="1.5"/>
+    <text x="18" y="70" fill="#e2e8f0" font-size="17" font-weight="700">Find the signal.</text>
+    <text x="18" y="96" fill="#94a3b8" font-size="10">Research the unknown, ask better</text>
+    <text x="18" y="112" fill="#94a3b8" font-size="10">questions, and map the problem.</text>
+    <text x="18" y="130" fill="#475569" font-size="8">DISCOVER → UNDERSTAND</text>
+    <circle cx="226" cy="26" r="3" fill="#818cf8" opacity=".75"/>
+  </g>
+
+  <g transform="translate(298 56)">
+    <rect width="254" height="140" rx="8" fill="#0b1020" stroke="#1e293b"/>
+    <rect width="254" height="2" rx="1" fill="url(#accent)" class="glint g2"/>
+    <rect x="1" y="3" width="252" height="136" rx="7" fill="url(#microgrid)" opacity=".32"/>
+    <text x="18" y="28" fill="#38bdf8" font-size="10" letter-spacing="1" class="index i2">02 / BUILD</text>
+    <path d="M18 42H55" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="18" y="70" fill="#e2e8f0" font-size="17" font-weight="700">Give ideas form.</text>
+    <text x="18" y="96" fill="#94a3b8" font-size="10">Make useful tools, responsive</text>
+    <text x="18" y="112" fill="#94a3b8" font-size="10">interfaces, and working prototypes.</text>
+    <text x="18" y="130" fill="#475569" font-size="8">DESIGN → MAKE</text>
+    <circle cx="226" cy="26" r="3" fill="#38bdf8" opacity=".75"/>
+  </g>
+
+  <g transform="translate(570 56)">
+    <rect width="254" height="140" rx="8" fill="#0b1020" stroke="#1e293b"/>
+    <rect width="254" height="2" rx="1" fill="url(#accent)" class="glint g3"/>
+    <rect x="1" y="3" width="252" height="136" rx="7" fill="url(#microgrid)" opacity=".32"/>
+    <text x="18" y="28" fill="#818cf8" font-size="10" letter-spacing="1" class="index i3">03 / REFINE</text>
+    <path d="M18 42H55" stroke="#818cf8" stroke-width="1.5"/>
+    <text x="18" y="70" fill="#e2e8f0" font-size="17" font-weight="700">Make it matter.</text>
+    <text x="18" y="96" fill="#94a3b8" font-size="10">Test the result, learn from its</text>
+    <text x="18" y="112" fill="#94a3b8" font-size="10">limits, and improve what counts.</text>
+    <text x="18" y="130" fill="#475569" font-size="8">TEST → LEARN → IMPROVE</text>
+    <circle cx="226" cy="26" r="3" fill="#818cf8" opacity=".75"/>
+  </g>
+</svg>
